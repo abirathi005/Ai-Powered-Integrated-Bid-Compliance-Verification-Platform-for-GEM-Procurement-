@@ -43,6 +43,7 @@ Enterprise full-stack AI-Powered Bid Compliance Verification Platform for Govern
 ## Automated End-to-End Verification
 ```bash
 npm test
+<<<<<<< HEAD
 # Security, RBAC, PDF parser, duplicate-hash risk & CSV report tests:
 npm --prefix server exec tsx src/tests/securityAndRisk.test.ts
 ```
@@ -50,3 +51,6 @@ npm --prefix server exec tsx src/tests/securityAndRisk.test.ts
 ## Documentation & Deployment
 - **REST API Reference**: [docs/API.md](docs/API.md)
 - **Production & Docker Deployment**: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) (`docker compose up -d --build`)
+=======
+```
+>>>>>>> 6c91e8ab5ff79e8889a7495ae89db8c29dbc5fab
